@@ -24,6 +24,13 @@ Dataset terdiri dari 13 jaringan sosial dengan total 26 file CSV, yaitu:
 - 13 file Nodes
 - 13 file Edges
 
+Triadic influence as a proxy for compatibility
+in social relationships.
+
+Source: https://zenodo.org/records/7647000
+DOI: 10.5281/zenodo.7647000
+License: CC BY 4.0
+
 ### Atribut Nodes
 
 - ID
