@@ -15,10 +15,6 @@ Menganalisis kemampuan Graph Neural Network dalam memprediksi hubungan sosial an
 
 ## Dataset
 
-Dataset yang digunakan berasal dari Zenodo:
-
-https://zenodo.org/records/7647000
-
 Dataset terdiri dari 13 jaringan sosial dengan total 26 file CSV, yaitu:
 
 - 13 file Nodes
